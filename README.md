@@ -51,6 +51,7 @@ UIからバックエンド、デプロイまで領域を分けずに担当し、
 
 ## 代表プロジェクト
 
+<!-- 最近使っていないので非表示（2026-12-09）
 ### [Kanban](projects/kanban.md) — ダッシュボード / カンバンWebアプリ
 
 > タスク管理と情報収集を1画面に集約した、自分専用のプロダクト
@@ -91,6 +92,7 @@ UIからバックエンド、デプロイまで領域を分けずに担当し、
 - **技術**: Cloudflare / Terraform / Python / Go / Slack Bot / Gemini / Groq
 
 ---
+-->
 
 ### Claude Code Skill群設計 — AI開発環境そのものの設計
 
@@ -107,11 +109,14 @@ UIからバックエンド、デプロイまで領域を分けずに担当し、
 
 | プロジェクト | 概要 | 技術 |
 |---|---|---|
-| [Gorisan（ゴリさん）](projects/gorisan.md) | 関西弁AIトレーナーのLINE Bot。食事写真の解析、歩数の自動集計、相互応援で運動の継続を支える | Go / Gemini / Cloud Run / LINE |
 | [x-yuya Radio](projects/x-yuya-radio.md) | Codexと音声合成が毎朝ラジオ音声を自動生成 | Codex / AivisSpeech / Cloudflare |
 | [ai-audio](projects/ai-audio.md) | ホットキーで録音し、文字起こしとAI整形を経てクリップボードへ | Python / Groq Whisper / Gemini |
 | [youtube-importer](projects/youtube-importer.md) | YouTubeの新着を検知し、文字起こしと要約をObsidianへ自動保存 | Python / GitHub Actions / Groq Whisper |
 | [x-bookmark-enricher](projects/x-bookmark-enricher.md) | XのブックマークをAIで要約・タグ付けしてObsidianへ取り込み | TypeScript / Groq / Playwright |
+
+<!-- 最近使っていないので非表示（2026-12-09）
+| [Gorisan（ゴリさん）](projects/gorisan.md) | 関西弁AIトレーナーのLINE Bot。食事写真の解析、歩数の自動集計、相互応援で運動の継続を支える | Go / Gemini / Cloud Run / LINE |
+-->
 
 ---
 
