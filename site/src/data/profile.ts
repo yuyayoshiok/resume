@@ -135,21 +135,22 @@ export const articles = [
     href: "https://qiita.com/yuyayoshiok/items/f3cba038550043f7f2ae",
     site: "Qiita",
   },
-  {
-    title: "AIをひとつに絞れなかった僕が4つ同時に動かしたら最強の開発チームが出来た話",
-    href: "https://note.com/yuyaainocode/n/n91870c563a14",
-    site: "note",
-  },
-  {
-    title: "指示の質が全て。AIと一緒に考える習慣が、人への関わり方まで変えた話",
-    href: "https://note.com/yuyaainocode/n/ne73991194c0d",
-    site: "note",
-  },
-  {
-    title: "Obsidianにハマって、生活のほとんど全てのデータを分析している話",
-    href: "https://note.com/yuyaainocode/n/n5f64dfe86336",
-    site: "note",
-  },
+  // note は旧アカウント削除のため一旦非表示（2026-12-09）
+  // {
+  //   title: "AIをひとつに絞れなかった僕が4つ同時に動かしたら最強の開発チームが出来た話",
+  //   href: "https://note.com/yuyaainocode/n/n91870c563a14",
+  //   site: "note",
+  // },
+  // {
+  //   title: "指示の質が全て。AIと一緒に考える習慣が、人への関わり方まで変えた話",
+  //   href: "https://note.com/yuyaainocode/n/ne73991194c0d",
+  //   site: "note",
+  // },
+  // {
+  //   title: "Obsidianにハマって、生活のほとんど全てのデータを分析している話",
+  //   href: "https://note.com/yuyaainocode/n/n5f64dfe86336",
+  //   site: "note",
+  // },
 ] as const;
 
 export const aboutItems = [
