@@ -205,10 +205,9 @@ BPO企業での短時間勤務と並行して、個人事業主としてのフ�
 
 ## 技術発信
 
-AI駆動開発と生成AIの活用をテーマに、note と Qiita で記事を書いています。
+AI駆動開発と生成AIの活用をテーマに、Qiita で記事を書いています。
 
 - [【個人開発】GCP × Slack × AI × Obsidianで作る「第二の脳」を作った話](https://qiita.com/yuyayoshiok/items/f3cba038550043f7f2ae)（Qiita）
-- [AIをひとつに絞れなかった僕が4つ同時に動かしたら最強の開発チームが出来た話](https://note.com/yuyaainocode/n/n91870c563a14)（note）
 
 ---
 

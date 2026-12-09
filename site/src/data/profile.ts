@@ -11,7 +11,7 @@ export const profile = {
   links: [
     { label: "GitHub", href: "https://github.com/yuyayoshiok", icon: "github" },
     { label: "X", href: "https://x.com/yuyaainocode", icon: "x" },
-    { label: "note", href: "https://note.com/yuyaainocode", icon: "note" },
+    { label: "note", href: "https://note.com/yuyaainocodee", icon: "note" },
   ],
 } as const;
 
