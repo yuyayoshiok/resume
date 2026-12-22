@@ -51,11 +51,11 @@ UIからバックエンド、デプロイまで領域を分けずに担当し、
 
 ## 代表プロジェクト
 
-### [Yuya's Copilot](projects/kanban.md) — 毎日使う自分専用のホーム画面
+### [自分専用ダッシュボード](projects/kanban.md) — 毎日の情報を1画面に
 
 > 予定、健康、支出、天気、技術記事を1画面で確認できるWebアプリ
 
-![Yuya's Copilotのホーム画面](https://raw.githubusercontent.com/yuyayoshiok/resume/main/screenshots/copilot-home-widgets.webp)
+![自分専用ダッシュボードのホーム画面](https://raw.githubusercontent.com/yuyayoshiok/resume/main/screenshots/copilot-home-widgets.webp)
 
 *個人情報が出る部分は、ダミーの文字に置き換えてぼかしています*
 
