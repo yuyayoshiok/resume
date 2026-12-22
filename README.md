@@ -51,20 +51,22 @@ UIからバックエンド、デプロイまで領域を分けずに担当し、
 
 ## 代表プロジェクト
 
-<!-- 最近使っていないので非表示（2026-12-09）
-### [Kanban](projects/kanban.md) — ダッシュボード / カンバンWebアプリ
+### [Yuya's Copilot](projects/kanban.md) — 毎日使う自分専用のホーム画面
 
-> タスク管理と情報収集を1画面に集約した、自分専用のプロダクト
+> 予定、健康、支出、天気、技術記事を1画面で確認できるWebアプリ
 
-![Kanbanのタスク管理画面](https://raw.githubusercontent.com/yuyayoshiok/resume/main/screenshots/kanban-board.webp)
+![Yuya's Copilotのホーム画面](https://raw.githubusercontent.com/yuyayoshiok/resume/main/screenshots/copilot-home-widgets.webp)
 
-- Google Tasks API との双方向同期、ドラッグ&ドロップのカンバンUI、GitHub Issues 連携を実装
-- **複数のLLMへ同じ問いを並列で投げ、回答の良い部分をマージして最適解を作る「ディベートモード」** のAIチャットを実装
-- フロントエンドからサーバーレス関数、デプロイまで一人で担当。日常的に使いながら改善中
-- **技術**: React / TypeScript / Vite / Cloudflare
+*個人情報が出る部分は、ダミーの文字に置き換えてぼかしています*
+
+- 検索欄から、Google検索、ノート検索、AIチャット、タスク登録を使い分けられる
+- 普段の言葉で書いたタスクから、AIがタイトルと期限を読み取って登録
+- 設計から実装、デプロイ、運用まで一人で担当
+- **技術**: React / TypeScript / Vite / Express / Cloudflare Pages / Vercel
 
 ---
 
+<!-- 最近使っていないので非表示（2026-12-09）
 ### [AIバーチャルオフィス](projects/ai-office.md) — AI社員が部署として働く司令室（開発中）
 
 > 仕事はAI社員に任せて、外部への公開・送信・マージ・課金は必ず自分が承認する、エージェント基盤

@@ -8,7 +8,6 @@ const projects = defineCollection({
     pattern: [
       "*.md",
       // 最近使っていないので非表示（2026-12-09）。戻すときは下の行を消す
-      "!kanban.md",
       "!my-digital-butler.md",
       "!ai-office.md",
       "!gorisan.md",
