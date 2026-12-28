@@ -164,7 +164,7 @@ export function start(canvas: HTMLCanvasElement, data: Graph, buttons: HTMLButto
     }
     ctx.globalAlpha = 1;
 
-    const moving = grow < 1 || goal !== null || velocity !== 0;
+    const moving = grow < 1 || goal !== null || (!drag && velocity !== 0);
     if (moving && visible && !document.hidden) frame = requestAnimationFrame(draw);
   }
 
@@ -198,7 +198,7 @@ export function start(canvas: HTMLCanvasElement, data: Graph, buttons: HTMLButto
       out.append(text);
       if (selected.kind === "tech") {
         const { name, items } = selected;
-        text.textContent = items.length ? `${name} を使ったもの（${items.length}件）` : `${name} のタグが付いた項目は、下の一覧にありません。`;
+        text.textContent = items.length ? `${name} を使ったもの（${items.length}件）` : `${name} は「使っている技術」に載せています。実務と個人開発の項目には、このタグはありません。`;
         out.append(...items.map((item) => link(item, item.name)));
       } else {
         const names = [...selected.links].filter((n) => n.kind === "tech").map((n) => n.name);

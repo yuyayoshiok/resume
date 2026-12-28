@@ -31,25 +31,31 @@ const graph = buildGraph(
     <script is:inline>
       if (!(navigator.connection && navigator.connection.saveData) && window.CanvasRenderingContext2D && window.ResizeObserver) {
         document.documentElement.classList.add("has-graph");
+        // 図を読み込むスクリプトが届かなかったら、図の場所を閉じる
+        addEventListener("error", function (e) {
+          if (e.target instanceof HTMLScriptElement) document.documentElement.classList.remove("has-graph");
+        }, true);
       }
     </script>
 
     <section class="hero" aria-labelledby="hero-title">
-      <div>
+      <div class="hero-text">
         <h1 id="hero-title">{profile.name}</h1>
         <p class="hero-bio">{profile.bio.join("")}</p>
         <p class="hero-result">{story.highlight}</p>
-        <div class="pick">
-          <p class="hero-lead">実務{workCards.length}件と個人開発{projects.length}件を、使った技術でつないだ図です。</p>
-          <ul class="legend" aria-label="図の見方">
-            <li class="lg-work">実務</li><li class="lg-project">個人開発</li><li class="lg-tech">技術</li><li class="lg-group">分野</li>
-          </ul>
-          <div class="chips">{popularTechs(graph).map((name) => <button type="button" aria-pressed="false">{name}</button>)}</div>
-          <div class="pick-out" aria-live="polite"></div>
-        </div>
+      </div>
+      <div class="pick pick-head">
+        <p class="hero-lead">実務{workCards.length}件と個人開発{projects.length}件を、使った技術でつないだ図です。</p>
+        <ul class="legend" aria-label="図の見方">
+          <li class="lg-work">実務</li><li class="lg-project">個人開発</li><li class="lg-tech">技術</li><li class="lg-group">分野</li>
+        </ul>
       </div>
       <div class="stage">
         <canvas role="img" aria-label="作ったものと使った技術のつながりを表す立体の図。技術はボタンでも選べます。内容は下の一覧で読めます。"></canvas>
+      </div>
+      <div class="pick pick-body">
+        <div class="chips">{popularTechs(graph).map((name) => <button type="button" aria-pressed="false">{name}</button>)}</div>
+        <div class="pick-out" aria-live="polite"></div>
       </div>
     </section>
 
