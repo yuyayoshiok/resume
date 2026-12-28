@@ -51,16 +51,18 @@ UIからバックエンド、デプロイまで領域を分けずに担当し、
 
 ## 代表プロジェクト
 
-### [自分専用ダッシュボード](projects/kanban.md) — 毎日の情報を1画面に
+### [人生管理ダッシュボード](projects/kanban.md) — 毎日の情報をひとつの場所に
 
-> 予定、健康、支出、天気、技術記事を1画面で確認できるWebアプリ
+> 予定、健康、支出、天気、読みもの、書きためたノートを、ひとつのWebアプリで見渡せます
 
-![自分専用ダッシュボードのホーム画面](https://raw.githubusercontent.com/yuyayoshiok/resume/main/screenshots/copilot-home-widgets.webp)
+![人生管理ダッシュボードのホーム画面](https://raw.githubusercontent.com/yuyayoshiok/resume/main/screenshots/dashboard-home.webp)
 
-*個人情報が出る部分は、ダミーの文字に置き換えてぼかしています*
+*画面の中のデータは、すべて見本用のダミーです*
 
-- 検索欄から、Google検索、ノート検索、AIチャット、タスク登録を使い分けられる
+- ホーム、ヘルス、地図、くらし、読む、の画面に分けて、必要なものをすぐ開ける
+- 検索欄ひとつで、Google検索、ノート検索、AIへの質問、タスク登録を切り替えられる
 - 普段の言葉で書いたタスクから、AIがタイトルと期限を読み取って登録
+- Obsidianのノートを、内容の近さで並べた「地図」として眺められる
 - 設計から実装、デプロイ、運用まで一人で担当
 - **技術**: React / TypeScript / Vite / Express / Cloudflare Pages / Vercel
 
