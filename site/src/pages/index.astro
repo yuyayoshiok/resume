@@ -6,7 +6,7 @@ import { buildGraph, popularTechs } from "../lib/graph-data";
 
 const projects = (await getCollection("projects")).sort((a, b) => a.data.order - b.data.order);
 const base = import.meta.env.BASE_URL.replace(/\/$/, "");
-const previews: Record<string, string> = { kanban: "dashboard-home.webp" };
+const previews: Record<string, string> = { kanban: "dashboard-home.webp", monju: "monju-talk.webp" };
 
 const graph = buildGraph(
   [

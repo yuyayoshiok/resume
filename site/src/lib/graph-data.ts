@@ -22,6 +22,7 @@ const PARENTS: Record<string, string> = {
   "Access VBA": "VBA",
   "Cloudflare Pages": "Cloudflare",
   "Cloudflare R2": "Cloudflare",
+  "Cloudflare Containers": "Cloudflare",
   "Azure OpenAI Service": "Microsoft Azure",
 };
 
