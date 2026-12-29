@@ -41,7 +41,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, "");
   </nav>
 
   <article class="project-page">
-    <header class="project-page__header fade-in">
+    <header class="project-page__header">
       <h1 class="project-page__title">{project.data.title}</h1>
       <p class="project-page__subtitle">{project.data.subtitle}</p>
       <div class="project-page__tags">
@@ -49,12 +49,12 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, "");
       </div>
     </header>
 
-    <div class="project-page__body fade-in">
+    <div class="project-page__body">
       <Content />
     </div>
   </article>
 
-  <footer class="footer fade-in">
+  <footer class="wrap foot">
     <p>&copy; 2026 Y.Yuya</p>
   </footer>
 </Layout>

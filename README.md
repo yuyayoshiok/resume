@@ -68,6 +68,22 @@ UIからバックエンド、デプロイまで領域を分けずに担当し、
 
 ---
 
+### [文殊（monju）](projects/monju.md) — 複数のAIと同じ部屋で話す
+
+> 1つの質問に何人かのAIが答え、意見をまとめて、決めるのは自分
+
+![文殊の「みんなの知恵」のカード](https://raw.githubusercontent.com/yuyayoshiok/resume/main/screenshots/monju-talk.webp)
+
+*画面の中の会話は、すべて見本用のダミーです*
+
+- 「知恵を貸して」で、Claude・Gemini・OpenCodeなどが互いの答えを見ずに考え、一致点と割れた点を1枚にまとめる
+- 作業フォルダやリポジトリを選んで、調べものやファイルの読み書きを任せる
+- 定期実行やWebページの見張りは、許可したものだけを動かす
+- クラウド版はスマホから使え、登録した端末のパスキーで開く
+- **技術**: React / TypeScript / Node.js / Cloudflare Workers・Durable Objects・Containers / ACP / MCP / WebGL
+
+---
+
 <!-- 最近使っていないので非表示（2026-12-09）
 ### [AIバーチャルオフィス](projects/ai-office.md) — AI社員が部署として働く司令室（開発中）
 
